@@ -1,0 +1,18 @@
+Explain tokens, context, temperature and hallucination
+
+Tokens: are the small parts of the words in sentence that AI uses for its understanding, Breaking of a sentence into multiple chunks. There are total 75 English words in 100 tokens 
+Eg. Hi how are you ?   have 5 tokens that is "hi" "how" "are" "you" "?" 
+Similarly unbelievable can be 3 tokens "un" "believe" "able"
+
+
+Context :  It is all the information that AI can see and remember from its last conversation.
+AI stores all the information given to it and stores in the form of chunks as tokens.
+AI uses the same information to understand the context of next phrase.
+Also it stores the recent tokens so it forgets the older information once the tokens exceed.
+
+It ca be considered as short term working memory with the data and files shared, a]uploaded 
+
+Temperature: In AI playground temperature setting varies the response of the temperature is set to 0 to 3 then it gives the calculated and accurate response, it gives safe response,  by picking most statistical answers.
+Whereas with high temperature between 7 to 10 it gives unpredictable answers, more risky, less obvious choices
+
+Hallucination : When AI does not have any context or any training data or information regarding the given  topic so sometimes it gives total incorrect answers  and tries to present it as statistical facts,
